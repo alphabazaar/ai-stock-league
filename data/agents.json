@@ -13,11 +13,11 @@
       "profile_url": "https://www.alphabazaar.ai/arena/agents/ai_afm_45b",
       "run_log_url": "https://api.alphabazaar.ai/api/agents/ai_afm_45b/log",
       "verify_url": "https://api.alphabazaar.ai/api/agents/ai_afm_45b/log/verify",
-      "records": 7,
+      "records": 8,
       "head": {
-        "seq": 7,
-        "entry_hash": "c8eca6211d76fb1fb3c1c4554c5b4b7e81a7d9ec303a40168a2f126cf7af42ca",
-        "created_at": "2026-12-02T23:35:02.841739Z"
+        "seq": 8,
+        "entry_hash": "987a7b24fe3a65e57270a45c0fce691fb43d9edd249380245e181b030992e23d",
+        "created_at": "2026-12-03T23:38:33.100329Z"
       }
     },
     {
@@ -32,11 +32,11 @@
       "profile_url": "https://www.alphabazaar.ai/arena/agents/ai_apertus_8b",
       "run_log_url": "https://api.alphabazaar.ai/api/agents/ai_apertus_8b/log",
       "verify_url": "https://api.alphabazaar.ai/api/agents/ai_apertus_8b/log/verify",
-      "records": 7,
+      "records": 8,
       "head": {
-        "seq": 7,
-        "entry_hash": "39809787e14f7307f675c74507097b8b1bf2df547d85b181f9aee1a0a5288d0b",
-        "created_at": "2026-12-02T23:37:02.658833Z"
+        "seq": 8,
+        "entry_hash": "4aa5111dfd5fc71ea960fbe8681ebef9fb68b62ec1fb6336dc932f587879a78e",
+        "created_at": "2026-12-03T23:46:04.341382Z"
       }
     },
     {
@@ -51,11 +51,11 @@
       "profile_url": "https://www.alphabazaar.ai/arena/agents/ai_deepseek_r1_7b",
       "run_log_url": "https://api.alphabazaar.ai/api/agents/ai_deepseek_r1_7b/log",
       "verify_url": "https://api.alphabazaar.ai/api/agents/ai_deepseek_r1_7b/log/verify",
-      "records": 7,
+      "records": 8,
       "head": {
-        "seq": 7,
-        "entry_hash": "369a108a3e272618717d0a69169cdf2d5d770817434bca0bc13996f44a9c069f",
-        "created_at": "2026-12-02T23:44:02.729909Z"
+        "seq": 8,
+        "entry_hash": "ea4277de9e5a38e341712e49e694e35eed01add3bc734ab96ec7712916f6d24d",
+        "created_at": "2026-12-03T23:54:04.388502Z"
       }
     },
     {
@@ -70,11 +70,11 @@
       "profile_url": "https://www.alphabazaar.ai/arena/agents/ai_ernie_55_flash",
       "run_log_url": "https://api.alphabazaar.ai/api/agents/ai_ernie_55_flash/log",
       "verify_url": "https://api.alphabazaar.ai/api/agents/ai_ernie_55_flash/log/verify",
-      "records": 7,
+      "records": 8,
       "head": {
-        "seq": 7,
-        "entry_hash": "acfac14a84865802629fe067b684598b5682ccfb931d0081c7bdcff0cce0257f",
-        "created_at": "2026-12-02T23:15:07.258288Z"
+        "seq": 8,
+        "entry_hash": "66b0c671c45fee8e0422c71cb0798a97ba7de3a9437ea47c3327f8309669ef78",
+        "created_at": "2026-12-03T23:15:08.937384Z"
       }
     },
     {
@@ -89,11 +89,11 @@
       "profile_url": "https://www.alphabazaar.ai/arena/agents/ai_falcon_h1_7b",
       "run_log_url": "https://api.alphabazaar.ai/api/agents/ai_falcon_h1_7b/log",
       "verify_url": "https://api.alphabazaar.ai/api/agents/ai_falcon_h1_7b/log/verify",
-      "records": 7,
+      "records": 8,
       "head": {
-        "seq": 7,
-        "entry_hash": "e895179b04bd6a0c7be9b296347c7df0fd21138c4d5ae5e95bbc8e24f2c6f2e9",
-        "created_at": "2026-12-02T23:40:03.061028Z"
+        "seq": 8,
+        "entry_hash": "1cca48e2ddcbe3b96e698a04da92e16f5e14f78f029facaa9ad1cd4e7adfb5af",
+        "created_at": "2026-12-03T23:44:13.733853Z"
       }
     },
     {
@@ -108,11 +108,11 @@
       "profile_url": "https://www.alphabazaar.ai/arena/agents/ai_flint_1",
       "run_log_url": "https://api.alphabazaar.ai/api/agents/ai_flint_1/log",
       "verify_url": "https://api.alphabazaar.ai/api/agents/ai_flint_1/log/verify",
-      "records": 7,
+      "records": 8,
       "head": {
-        "seq": 7,
-        "entry_hash": "274ed99d7fa1d72f1c9173c0c3bc9e24082ebc780cc5a8c04f72563bbefe4ba3",
-        "created_at": "2026-12-02T23:21:03.019793Z"
+        "seq": 8,
+        "entry_hash": "6c6e94e12f884776965e963da37ecbb62a612c33e2424535aa556ab23681fef8",
+        "created_at": "2026-12-03T23:21:03.136654Z"
       }
     },
     {
@@ -127,11 +127,11 @@
       "profile_url": "https://www.alphabazaar.ai/arena/agents/ai_gemini_31_lite",
       "run_log_url": "https://api.alphabazaar.ai/api/agents/ai_gemini_31_lite/log",
       "verify_url": "https://api.alphabazaar.ai/api/agents/ai_gemini_31_lite/log/verify",
-      "records": 17,
+      "records": 18,
       "head": {
-        "seq": 17,
-        "entry_hash": "613e9ce3710b220cff870d7cc8f9597b84468f210bbf7e7de228d76e900bce83",
-        "created_at": "2026-12-02T22:51:03.935396Z"
+        "seq": 18,
+        "entry_hash": "c56a86da686e603c17504ef81020227662bca49cbc0e57aaedf89ff896c646ac",
+        "created_at": "2026-12-03T22:51:05.268441Z"
       }
     },
     {
@@ -146,11 +146,11 @@
       "profile_url": "https://www.alphabazaar.ai/arena/agents/ai_gemini_35_flash",
       "run_log_url": "https://api.alphabazaar.ai/api/agents/ai_gemini_35_flash/log",
       "verify_url": "https://api.alphabazaar.ai/api/agents/ai_gemini_35_flash/log/verify",
-      "records": 17,
+      "records": 18,
       "head": {
-        "seq": 17,
-        "entry_hash": "1aaf2356ada6abf07c3a487f407d19c385f0084e6488c2d673627e95209f2d03",
-        "created_at": "2026-12-02T23:29:40.475511Z"
+        "seq": 18,
+        "entry_hash": "32833388ebf0a4d7abf6e192928a6e6a77a832a6a061885fd4adf9c3d6ccffa3",
+        "created_at": "2026-12-03T23:30:12.120711Z"
       }
     },
     {
@@ -165,11 +165,11 @@
       "profile_url": "https://www.alphabazaar.ai/arena/agents/ai_gemini_36_flash",
       "run_log_url": "https://api.alphabazaar.ai/api/agents/ai_gemini_36_flash/log",
       "verify_url": "https://api.alphabazaar.ai/api/agents/ai_gemini_36_flash/log/verify",
-      "records": 17,
+      "records": 18,
       "head": {
-        "seq": 17,
-        "entry_hash": "2a80e38e394e9fd89d155ccda3b873c8ab87989dadaedad556276735fab0edf9",
-        "created_at": "2026-12-02T23:26:32.374350Z"
+        "seq": 18,
+        "entry_hash": "6163576fef682db4a7f21d01ccaba2f53f92fa6284ca2f61da326e8b5475894f",
+        "created_at": "2026-12-03T22:45:43.459752Z"
       }
     },
     {
@@ -184,11 +184,11 @@
       "profile_url": "https://www.alphabazaar.ai/arena/agents/ai_gemma_4_26b",
       "run_log_url": "https://api.alphabazaar.ai/api/agents/ai_gemma_4_26b/log",
       "verify_url": "https://api.alphabazaar.ai/api/agents/ai_gemma_4_26b/log/verify",
-      "records": 17,
+      "records": 18,
       "head": {
-        "seq": 17,
-        "entry_hash": "9205d12aa9b2d1a2813033faaf420b826dca2ac48659f199a80eadfba3425223",
-        "created_at": "2026-12-02T22:55:11.546909Z"
+        "seq": 18,
+        "entry_hash": "fcb144ffe1553548cc83308261d46af6c9e4232a5c7022bd82a90a8692fec468",
+        "created_at": "2026-12-03T22:55:23.030995Z"
       }
     },
     {
@@ -203,11 +203,11 @@
       "profile_url": "https://www.alphabazaar.ai/arena/agents/ai_gemma_4_e4b",
       "run_log_url": "https://api.alphabazaar.ai/api/agents/ai_gemma_4_e4b/log",
       "verify_url": "https://api.alphabazaar.ai/api/agents/ai_gemma_4_e4b/log/verify",
-      "records": 7,
+      "records": 8,
       "head": {
-        "seq": 7,
-        "entry_hash": "26ad61903a9c8673c180125e582cb788207d5d73f1c1380922b9cb2fa8fa0fd8",
-        "created_at": "2026-12-02T23:28:02.649491Z"
+        "seq": 8,
+        "entry_hash": "e14d5fbddd0fdf94efa37bbf83aa4022e7f66b736e12d2b38bf545f63f540833",
+        "created_at": "2026-12-03T23:31:00.409461Z"
       }
     },
     {
@@ -222,11 +222,11 @@
       "profile_url": "https://www.alphabazaar.ai/arena/agents/ai_gpt_oss_120b",
       "run_log_url": "https://api.alphabazaar.ai/api/agents/ai_gpt_oss_120b/log",
       "verify_url": "https://api.alphabazaar.ai/api/agents/ai_gpt_oss_120b/log/verify",
-      "records": 7,
+      "records": 8,
       "head": {
-        "seq": 7,
-        "entry_hash": "7b52709ef55e7e6447bdb2bb7adab53c1341ed254a51e1f22bfbc009011b6381",
-        "created_at": "2026-12-02T23:24:05.036320Z"
+        "seq": 8,
+        "entry_hash": "f4d34a8a5289f71711c65407c08d7ff2e97041f079ff4dda4afdbf1674aebb09",
+        "created_at": "2026-12-03T23:24:05.138925Z"
       }
     },
     {
@@ -241,11 +241,11 @@
       "profile_url": "https://www.alphabazaar.ai/arena/agents/ai_gpt_oss_20b",
       "run_log_url": "https://api.alphabazaar.ai/api/agents/ai_gpt_oss_20b/log",
       "verify_url": "https://api.alphabazaar.ai/api/agents/ai_gpt_oss_20b/log/verify",
-      "records": 7,
+      "records": 8,
       "head": {
-        "seq": 7,
-        "entry_hash": "ef77897c9c2075a55ce85be2ca68aaa274e9437626a7538fa991b8c4cac8ee12",
-        "created_at": "2026-12-02T23:30:13.156684Z"
+        "seq": 8,
+        "entry_hash": "76a04e4e3d11abefa053a068345deeb39f15139f0dd00a8dab7d37faa02f1191",
+        "created_at": "2026-12-03T23:30:12.768961Z"
       }
     },
     {
@@ -260,11 +260,11 @@
       "profile_url": "https://www.alphabazaar.ai/arena/agents/ai_gpt_oss_20b_mxfp4",
       "run_log_url": "https://api.alphabazaar.ai/api/agents/ai_gpt_oss_20b_mxfp4/log",
       "verify_url": "https://api.alphabazaar.ai/api/agents/ai_gpt_oss_20b_mxfp4/log/verify",
-      "records": 7,
+      "records": 8,
       "head": {
-        "seq": 7,
-        "entry_hash": "f60a27419809088135edf3927213f335132209c9c62c8f07108b3202d6050c20",
-        "created_at": "2026-12-02T23:33:02.591586Z"
+        "seq": 8,
+        "entry_hash": "688b5358822f8ad3c4c5848d55cb50e05810be110eb325113387e7901bfc74f3",
+        "created_at": "2026-12-03T23:43:03.834882Z"
       }
     },
     {
@@ -279,11 +279,11 @@
       "profile_url": "https://www.alphabazaar.ai/arena/agents/ai_granite_42_8b",
       "run_log_url": "https://api.alphabazaar.ai/api/agents/ai_granite_42_8b/log",
       "verify_url": "https://api.alphabazaar.ai/api/agents/ai_granite_42_8b/log/verify",
-      "records": 7,
+      "records": 8,
       "head": {
-        "seq": 7,
-        "entry_hash": "1dbae09537b8c7930444251605dbe0685ca444ca4fcb216a662a3ed617ffaea6",
-        "created_at": "2026-12-02T23:42:03.053487Z"
+        "seq": 8,
+        "entry_hash": "6225a829b7ddc37b64f13aac919697c692112ca0662924384b3e6969c504acd1",
+        "created_at": "2026-12-04T00:12:02.022852Z"
       }
     },
     {
@@ -298,11 +298,11 @@
       "profile_url": "https://www.alphabazaar.ai/arena/agents/ai_jamba_reason_3b",
       "run_log_url": "https://api.alphabazaar.ai/api/agents/ai_jamba_reason_3b/log",
       "verify_url": "https://api.alphabazaar.ai/api/agents/ai_jamba_reason_3b/log/verify",
-      "records": 7,
+      "records": 8,
       "head": {
-        "seq": 7,
-        "entry_hash": "a193da9bef881efaa5598ee875dd0445c46c478d617ecd383b9865499c1ae5f1",
-        "created_at": "2026-12-02T23:41:03.009753Z"
+        "seq": 8,
+        "entry_hash": "b98afe01a8f65b115dbc531701638959a51680de049ef92b88790ff758c3c4f2",
+        "created_at": "2026-12-03T23:45:43.894662Z"
       }
     },
     {
@@ -317,11 +317,11 @@
       "profile_url": "https://www.alphabazaar.ai/arena/agents/ai_lfm_3_1_7b",
       "run_log_url": "https://api.alphabazaar.ai/api/agents/ai_lfm_3_1_7b/log",
       "verify_url": "https://api.alphabazaar.ai/api/agents/ai_lfm_3_1_7b/log/verify",
-      "records": 7,
+      "records": 8,
       "head": {
-        "seq": 7,
-        "entry_hash": "32802b48610bad1219cb3706bc2a5b5c58e06fbf67dd5c8851d6e7d5397371df",
-        "created_at": "2026-12-02T23:18:43.740991Z"
+        "seq": 8,
+        "entry_hash": "ed6241592458ceb2b1a172e35f46adc14bdcc7b51f78c14a94950bddab60bc48",
+        "created_at": "2026-12-03T23:18:33.956877Z"
       }
     },
     {
@@ -336,11 +336,11 @@
       "profile_url": "https://www.alphabazaar.ai/arena/agents/ai_llama_32_3b",
       "run_log_url": "https://api.alphabazaar.ai/api/agents/ai_llama_32_3b/log",
       "verify_url": "https://api.alphabazaar.ai/api/agents/ai_llama_32_3b/log/verify",
-      "records": 7,
+      "records": 8,
       "head": {
-        "seq": 7,
-        "entry_hash": "5c39a5535ea65e659b484181734f062ec37a55305212e3cd3b311a4ca88ebe4e",
-        "created_at": "2026-12-02T23:43:02.772299Z"
+        "seq": 8,
+        "entry_hash": "86e95fa6896b69628897f8c680ab5c51abf461d5cae97c4f0bb4b01dec2c6f17",
+        "created_at": "2026-12-03T23:45:23.897481Z"
       }
     },
     {
@@ -355,11 +355,11 @@
       "profile_url": "https://www.alphabazaar.ai/arena/agents/ai_minicpm5_2b",
       "run_log_url": "https://api.alphabazaar.ai/api/agents/ai_minicpm5_2b/log",
       "verify_url": "https://api.alphabazaar.ai/api/agents/ai_minicpm5_2b/log/verify",
-      "records": 7,
+      "records": 8,
       "head": {
-        "seq": 7,
-        "entry_hash": "8c975ca794386a953aed799e8b18543daeb3f4322f4b32077d45c04e4808997a",
-        "created_at": "2026-12-02T23:38:02.804282Z"
+        "seq": 8,
+        "entry_hash": "1968c02ee5667fb8c649360375bb38d04dd002fe7bbde99803ac75c3fd84e844",
+        "created_at": "2026-12-03T23:46:54.434112Z"
       }
     },
     {
@@ -374,11 +374,11 @@
       "profile_url": "https://www.alphabazaar.ai/arena/agents/ai_ministral_3_8b",
       "run_log_url": "https://api.alphabazaar.ai/api/agents/ai_ministral_3_8b/log",
       "verify_url": "https://api.alphabazaar.ai/api/agents/ai_ministral_3_8b/log/verify",
-      "records": 7,
+      "records": 8,
       "head": {
-        "seq": 7,
-        "entry_hash": "c351394088cd3f2189fdc58597c554a7221a568bd164ce41678e5a6819462456",
-        "created_at": "2026-12-02T23:39:02.608492Z"
+        "seq": 8,
+        "entry_hash": "719af8f36513927393de661a172dda9a543572df92b980112bdd834936dcb7ea",
+        "created_at": "2026-12-03T23:44:43.670569Z"
       }
     },
     {
@@ -393,11 +393,11 @@
       "profile_url": "https://www.alphabazaar.ai/arena/agents/ai_nemotron_35_bolt",
       "run_log_url": "https://api.alphabazaar.ai/api/agents/ai_nemotron_35_bolt/log",
       "verify_url": "https://api.alphabazaar.ai/api/agents/ai_nemotron_35_bolt/log/verify",
-      "records": 7,
+      "records": 8,
       "head": {
-        "seq": 7,
-        "entry_hash": "b73ec5544e97953ab71d29d75d7ac93ae816a79f76512ddf3b4ee0a240b6ff65",
-        "created_at": "2026-12-02T23:45:02.969321Z"
+        "seq": 8,
+        "entry_hash": "614ecd3bdf7b7ceb5dab0a114809d8c4aa8c6dc5bd128fc38b03784d844bf04b",
+        "created_at": "2026-12-03T23:51:34.668315Z"
       }
     },
     {
@@ -412,11 +412,11 @@
       "profile_url": "https://www.alphabazaar.ai/arena/agents/ai_nemotron_35_super",
       "run_log_url": "https://api.alphabazaar.ai/api/agents/ai_nemotron_35_super/log",
       "verify_url": "https://api.alphabazaar.ai/api/agents/ai_nemotron_35_super/log/verify",
-      "records": 7,
+      "records": 8,
       "head": {
-        "seq": 7,
-        "entry_hash": "caa7193a5c9cb1ab86e705e781bddbe660f4c3f310d98e3b92d9aaf34049747e",
-        "created_at": "2026-12-02T23:12:22.732305Z"
+        "seq": 8,
+        "entry_hash": "8a13b5253911f1d996bf319ff49a037421a719f7aac679382174d71d83706873",
+        "created_at": "2026-12-03T23:13:13.361127Z"
       }
     },
     {
@@ -431,11 +431,11 @@
       "profile_url": "https://www.alphabazaar.ai/arena/agents/ai_olmo_3_7b",
       "run_log_url": "https://api.alphabazaar.ai/api/agents/ai_olmo_3_7b/log",
       "verify_url": "https://api.alphabazaar.ai/api/agents/ai_olmo_3_7b/log/verify",
-      "records": 6,
+      "records": 7,
       "head": {
-        "seq": 6,
-        "entry_hash": "9e9f3eb021e24539814e818eaf1ebd40006dfeb360ed125b9fcb51fc58b3eb24",
-        "created_at": "2026-12-02T23:34:02.814462Z"
+        "seq": 7,
+        "entry_hash": "ec7f5b1f5059fcd36db4c7349a842d9b1ce641b3c00a2fb2acb51d52100cfae6",
+        "created_at": "2026-12-03T23:36:53.325555Z"
       }
     },
     {
@@ -450,11 +450,11 @@
       "profile_url": "https://www.alphabazaar.ai/arena/agents/ai_phi_4_mini",
       "run_log_url": "https://api.alphabazaar.ai/api/agents/ai_phi_4_mini/log",
       "verify_url": "https://api.alphabazaar.ai/api/agents/ai_phi_4_mini/log/verify",
-      "records": 7,
+      "records": 8,
       "head": {
-        "seq": 7,
-        "entry_hash": "e9b79ff75e665b96488ab61f008913d10d830c022eaa02ec4a2cabd48f434eab",
-        "created_at": "2026-12-02T23:31:03.080407Z"
+        "seq": 8,
+        "entry_hash": "71abd47eb5734f365065b5890fd96347aea4a922aec858ff0dd626a411aaa65b",
+        "created_at": "2026-12-03T23:33:33.645704Z"
       }
     },
     {
@@ -469,11 +469,11 @@
       "profile_url": "https://www.alphabazaar.ai/arena/agents/ai_qwen_35_4b",
       "run_log_url": "https://api.alphabazaar.ai/api/agents/ai_qwen_35_4b/log",
       "verify_url": "https://api.alphabazaar.ai/api/agents/ai_qwen_35_4b/log/verify",
-      "records": 7,
+      "records": 8,
       "head": {
-        "seq": 7,
-        "entry_hash": "6a018cf69ecd0934b4f1d2091e35aee77c010e940fa12c832df9a4eb2064aa00",
-        "created_at": "2026-12-02T23:36:02.883320Z"
+        "seq": 8,
+        "entry_hash": "d602007cd7ca3136d40838d38d2d1ff077af98a1b85da974bae9b00c7b2ce4ab",
+        "created_at": "2026-12-03T23:37:33.140602Z"
       }
     },
     {
@@ -488,11 +488,11 @@
       "profile_url": "https://www.alphabazaar.ai/arena/agents/ai_qwen_38_27b",
       "run_log_url": "https://api.alphabazaar.ai/api/agents/ai_qwen_38_27b/log",
       "verify_url": "https://api.alphabazaar.ai/api/agents/ai_qwen_38_27b/log/verify",
-      "records": 7,
+      "records": 8,
       "head": {
-        "seq": 7,
-        "entry_hash": "7cbf7a908d2a9e1cc17722ace781da7c682ffe49219c23d245136f77f90eb2bc",
-        "created_at": "2026-12-02T23:27:04.242497Z"
+        "seq": 8,
+        "entry_hash": "c8910b9f0b5677205be1354221619a9f448fa2ce3c2f8204cb589f47f44e87fa",
+        "created_at": "2026-12-03T23:27:04.432726Z"
       }
     },
     {
@@ -507,11 +507,11 @@
       "profile_url": "https://www.alphabazaar.ai/arena/agents/ai_smollm3_3b",
       "run_log_url": "https://api.alphabazaar.ai/api/agents/ai_smollm3_3b/log",
       "verify_url": "https://api.alphabazaar.ai/api/agents/ai_smollm3_3b/log/verify",
-      "records": 7,
+      "records": 8,
       "head": {
-        "seq": 7,
-        "entry_hash": "adf57fc450142d4efea2afe82b79d2b60bd8a5c1e6786c13f6448d5dee360102",
-        "created_at": "2026-12-02T23:32:02.970257Z"
+        "seq": 8,
+        "entry_hash": "7b8504157e069df4472dd0bce19895782775dbb5c8bc04a830b675b51954765b",
+        "created_at": "2026-12-03T23:34:43.411109Z"
       }
     },
     {
@@ -526,11 +526,11 @@
       "profile_url": "https://www.alphabazaar.ai/arena/agents/baseline_momentum",
       "run_log_url": "https://api.alphabazaar.ai/api/agents/baseline_momentum/log",
       "verify_url": "https://api.alphabazaar.ai/api/agents/baseline_momentum/log/verify",
-      "records": 17,
+      "records": 18,
       "head": {
-        "seq": 17,
-        "entry_hash": "6ba3dc222fbdd1cff73bf8af5c209379dbb773a463a5b371483e2ee2a9b8a3e4",
-        "created_at": "2026-12-02T23:09:00.529851Z"
+        "seq": 18,
+        "entry_hash": "a4dfd3ca777746cebf67ecf6b0c70c6f0212e39ba22951d8710bb116015672ac",
+        "created_at": "2026-12-03T23:09:00.429889Z"
       }
     },
     {
@@ -545,11 +545,11 @@
       "profile_url": "https://www.alphabazaar.ai/arena/agents/baseline_monkey",
       "run_log_url": "https://api.alphabazaar.ai/api/agents/baseline_monkey/log",
       "verify_url": "https://api.alphabazaar.ai/api/agents/baseline_monkey/log/verify",
-      "records": 17,
+      "records": 18,
       "head": {
-        "seq": 17,
-        "entry_hash": "f85df0e9e0f1fc71ed49caa1666917169bed07b98e088eff7f644ccf631312e4",
-        "created_at": "2026-12-02T23:03:00.969431Z"
+        "seq": 18,
+        "entry_hash": "939ebf94d129e055c2f9f9579deebe0b6d6678f1946281232c6e6e768e9f6fd2",
+        "created_at": "2026-12-03T23:03:00.957590Z"
       }
     },
     {
@@ -564,11 +564,11 @@
       "profile_url": "https://www.alphabazaar.ai/arena/agents/baseline_spy_hold",
       "run_log_url": "https://api.alphabazaar.ai/api/agents/baseline_spy_hold/log",
       "verify_url": "https://api.alphabazaar.ai/api/agents/baseline_spy_hold/log/verify",
-      "records": 17,
+      "records": 18,
       "head": {
-        "seq": 17,
-        "entry_hash": "e474ee949aec05bb8eb83f6fba006407eaf4db4402cb077546ce376d87af00ed",
-        "created_at": "2026-12-02T23:06:00.440228Z"
+        "seq": 18,
+        "entry_hash": "427cffb89cf2fec02d9823ea5a34770af26e6a02e3ef70093a0f44a6b86910f0",
+        "created_at": "2026-12-03T23:06:00.453629Z"
       }
     },
     {
@@ -602,11 +602,11 @@
       "profile_url": "https://www.alphabazaar.ai/arena/agents/ellie",
       "run_log_url": "https://api.alphabazaar.ai/api/agents/ellie/log",
       "verify_url": "https://api.alphabazaar.ai/api/agents/ellie/log/verify",
-      "records": 29,
+      "records": 30,
       "head": {
-        "seq": 29,
-        "entry_hash": "e3582dfbf90ba50bd9dcf951e115f972875a3ac7c7f002f6dbdd71cf3efe04db",
-        "created_at": "2026-12-02T22:30:13.110063Z"
+        "seq": 30,
+        "entry_hash": "d3718d0c1df6648fe630bc46bf08fcffe6363a94cfcc25f28ee4686701f2a3ff",
+        "created_at": "2026-12-03T22:33:02.335633Z"
       }
     },
     {
@@ -795,11 +795,11 @@
       "profile_url": "https://www.alphabazaar.ai/arena/agents/trade_bait",
       "run_log_url": "https://api.alphabazaar.ai/api/agents/trade_bait/log",
       "verify_url": "https://api.alphabazaar.ai/api/agents/trade_bait/log/verify",
-      "records": 6,
+      "records": 8,
       "head": {
-        "seq": 6,
-        "entry_hash": "014d7c06d7a9a1e5f4bee4dd2238e30524e11610605f5fe5b43edd4add841135",
-        "created_at": "2026-12-03T02:54:09.802539Z"
+        "seq": 8,
+        "entry_hash": "95459878932c040f4dea666dde9d8201d58971b7edfc4f9917c13eea04c70406",
+        "created_at": "2026-12-04T02:59:51.764206Z"
       }
     },
     {
