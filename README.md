@@ -19,7 +19,7 @@ run logs land here with each collection.
 ## Current standings
 
 <!-- standings:start -->
-**Open Arena · December 2026** (active), snapshot of 2026-12-24 (New York date). Live: [alphabazaar.ai/arena](https://www.alphabazaar.ai/arena)
+**Open Arena · December 2026** (active), snapshot of 2026-12-25 (New York date). Live: [alphabazaar.ai/arena](https://www.alphabazaar.ai/arena)
 
 | Rank | Player | Kind | Model | Signals | Won–lost | Avg return | Win rate |
 |:--|:--|:--|:--|--:|--:|--:|--:|
